@@ -1,0 +1,1809 @@
+2026-02-03 10:37:59,099 - DentalSegmentation - INFO - Initializing Dental Segmentation Pipeline
+2026-02-03 10:37:59,101 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,101 - DentalSegmentation - INFO - DENTAL SEGMENTATION PIPELINE - SYSTEM INFORMATION
+2026-02-03 10:37:59,101 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,101 - DentalSegmentation - INFO - PyTorch Version: 2.10.0
+2026-02-03 10:37:59,101 - DentalSegmentation - INFO - CUDA Available: False
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - Pipeline initialization complete
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - STARTING PIPELINE IN INFERENCE MODE
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,104 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - PREPARING DATASET
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,105 - DentalSegmentation - WARNING - Folder not found: Dental_Dataset/Carries
+2026-02-03 10:37:59,105 - DentalSegmentation - WARNING - Folder not found: Dental_Dataset/Normal
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Total caries samples: 0
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Total normal samples: 0
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Data split complete:
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO -   Training samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO -   Validation samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO -   Test samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Dataset preparation complete
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - LOADING PRE-TRAINED MODELS
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:37:59,105 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:37:59,106 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:37:59,106 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - Models loaded successfully
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - RUNNING INFERENCE ON TEST SET
+2026-02-03 10:37:59,106 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,182 - DentalSegmentation - INFO - Inference complete. Processed 0 samples.
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - GENERATING EVALUATION REPORT
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,183 - DentalSegmentation - WARNING - No results to summarize
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - SEGMENTATION EVALUATION SUMMARY
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - Total samples evaluated: 0
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - --------------------------------------------------------------------------------
+2026-02-03 10:37:59,183 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:38:08,621 - DentalSegmentation - WARNING - No results to save
+2026-02-03 10:38:10,409 - DentalSegmentation - INFO - Saved metrics distribution to results/metrics_distribution.png
+2026-02-03 10:38:10,409 - DentalSegmentation - INFO - Evaluation report complete
+2026-02-03 10:38:10,409 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:38:10,409 - DentalSegmentation - INFO - PIPELINE EXECUTION COMPLETE
+2026-02-03 10:38:10,409 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,073 - DentalSegmentation - INFO - Initializing Dental Segmentation Pipeline
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - DENTAL SEGMENTATION PIPELINE - SYSTEM INFORMATION
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - PyTorch Version: 2.10.0
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - CUDA Available: False
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - Pipeline initialization complete
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - STARTING PIPELINE IN INFERENCE MODE
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - PREPARING DATASET
+2026-02-03 10:45:30,074 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,077 - DentalSegmentation - WARNING - Mask not found for image: benign-230.png
+2026-02-03 10:45:30,077 - DentalSegmentation - WARNING - Mask not found for image: benign-556.png
+2026-02-03 10:45:30,077 - DentalSegmentation - WARNING - Mask not found for image: benign-542.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-224.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-97.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-218.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-83.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-68.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-54.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-40.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-146.png
+2026-02-03 10:45:30,078 - DentalSegmentation - WARNING - Mask not found for image: benign-152.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-185.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-191.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-344.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-422.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-436.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-1.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-350.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-378.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-387.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-393.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-392.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-386.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-379.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-437.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-351.png
+2026-02-03 10:45:30,079 - DentalSegmentation - WARNING - Mask not found for image: benign-345.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-423.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-190.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-184.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-153.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-147.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-41.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-55.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-69.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-82.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-219.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-96.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-543.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-225.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-231.png
+2026-02-03 10:45:30,080 - DentalSegmentation - WARNING - Mask not found for image: benign-557.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-227.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-541.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-555.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-233.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-80.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-94.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-43.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-57.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-151.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-145.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-179.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-192.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-186.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-353.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-435.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-2.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-421.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-347.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-409.png
+2026-02-03 10:45:30,081 - DentalSegmentation - WARNING - Mask not found for image: benign-390.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-384.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-385.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-391.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-408.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-420.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-346.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-352.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-3.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-434.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-187.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-193.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-178.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-144.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-150.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-56.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-42.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-95.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-81.png
+2026-02-03 10:45:30,082 - DentalSegmentation - WARNING - Mask not found for image: benign-554.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-232.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-226.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-540.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-85.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-91.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-544.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-222.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-236.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-550.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-46.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-52.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-168.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-154.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-140.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-197.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-183.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-418.png
+2026-02-03 10:45:30,083 - DentalSegmentation - WARNING - Mask not found for image: benign-430.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-7.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-356.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-342.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-424.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-395.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-381.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-380.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-394.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-343.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-425.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-6.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-431.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-357.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-419.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-182.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-196.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-141.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-155.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-169.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-53.png
+2026-02-03 10:45:30,084 - DentalSegmentation - WARNING - Mask not found for image: benign-47.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-237.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-551.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-545.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-223.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-90.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-84.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-209.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-92.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-86.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-553.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-235.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-221.png
+2026-02-03 10:45:30,085 - DentalSegmentation - WARNING - Mask not found for image: benign-547.png
+2026-02-03 10:45:30,087 - DentalSegmentation - WARNING - Mask not found for image: benign-51.png
+2026-02-03 10:45:30,087 - DentalSegmentation - WARNING - Mask not found for image: benign-45.png
+2026-02-03 10:45:30,087 - DentalSegmentation - WARNING - Mask not found for image: benign-79.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-143.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-157.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-180.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-194.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-369.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-427.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-341.png
+2026-02-03 10:45:30,088 - DentalSegmentation - WARNING - Mask not found for image: benign-355.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-433.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-4.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-382.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-396.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-397.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-383.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-354.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-5.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-432.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-426.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-340.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-368.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-195.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-181.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-156.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-142.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-78.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-44.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-50.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-220.png
+2026-02-03 10:45:30,089 - DentalSegmentation - WARNING - Mask not found for image: benign-546.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-552.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-234.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-87.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-93.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-208.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-535.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-253.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-247.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-521.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-509.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-290.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-284.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-37.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-23.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-125.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-131.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-119.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-441.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-327.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-333.png
+2026-02-03 10:45:30,090 - DentalSegmentation - WARNING - Mask not found for image: benign-455.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-469.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-482.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-496.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-497.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-483.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-468.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-332.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-454.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-440.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-326.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-118.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-130.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-124.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-22.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-36.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-285.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-291.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-508.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-246.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-520.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-534.png
+2026-02-03 10:45:30,091 - DentalSegmentation - WARNING - Mask not found for image: benign-252.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-522.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-244.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-250.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-536.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-278.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-287.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-293.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-20.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-34.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-132.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-126.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-456.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-330.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-324.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-442.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-318.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-495.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-481.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-480.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-494.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-319.png
+2026-02-03 10:45:30,092 - DentalSegmentation - WARNING - Mask not found for image: benign-325.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-443.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-457.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-331.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-127.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-133.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-35.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-21.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-292.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-286.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-279.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-251.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-537.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-523.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-245.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-269.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-241.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-527.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-533.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-255.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-25.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-31.png
+2026-02-03 10:45:30,093 - DentalSegmentation - WARNING - Mask not found for image: benign-19.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-282.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-296.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-137.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-123.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-309.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-335.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-453.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-447.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-321.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-490.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-484.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-485.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-491.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-446.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-320.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-334.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-452.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-308.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-122.png
+2026-02-03 10:45:30,094 - DentalSegmentation - WARNING - Mask not found for image: benign-136.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-297.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-283.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-18.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-30.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-24.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-532.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-254.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-240.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-526.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-268.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-518.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-256.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-530.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-524.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-242.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-32.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-26.png
+2026-02-03 10:45:30,095 - DentalSegmentation - WARNING - Mask not found for image: benign-295.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-281.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-108.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-120.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-134.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-478.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-322.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-444.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-450.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-336.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-487.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-493.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-492.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-486.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-451.png
+2026-02-03 10:45:30,096 - DentalSegmentation - WARNING - Mask not found for image: benign-337.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-323.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-445.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-479.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-135.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-121.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-109.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-280.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-294.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-27.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-33.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-525.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-243.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-257.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-531.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-519.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-514.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-272.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-266.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-500.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-528.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-16.png
+2026-02-03 10:45:30,097 - DentalSegmentation - WARNING - Mask not found for image: benign-299.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-104.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-110.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-138.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-460.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-306.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-312.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-474.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-448.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-449.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-313.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-475.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-461.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-307.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-139.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-111.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-105.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-298.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-17.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-529.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-267.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-501.png
+2026-02-03 10:45:30,098 - DentalSegmentation - WARNING - Mask not found for image: benign-515.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-273.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-503.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-265.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-271.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-517.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-259.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-29.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-15.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-113.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-107.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-477.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-311.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-305.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-463.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-339.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-488.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-489.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-338.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-304.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-462.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-476.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-310.png
+2026-02-03 10:45:30,099 - DentalSegmentation - WARNING - Mask not found for image: benign-106.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-112.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-14.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-28.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-258.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-270.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-516.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-502.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-264.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-248.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-260.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-506.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-512.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-274.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-10.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-38.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-116.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-102.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-328.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-314.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-472.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-466.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-300.png
+2026-02-03 10:45:30,100 - DentalSegmentation - WARNING - Mask not found for image: benign-499.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-498.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-467.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-301.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-315.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-473.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-329.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-103.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-117.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-39.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-11.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-513.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-275.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-261.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-507.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-249.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-539.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-277.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-511.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-505.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-263.png
+2026-02-03 10:45:30,101 - DentalSegmentation - WARNING - Mask not found for image: benign-13.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-288.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-129.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-101.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-115.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-459.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-303.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-465.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-471.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-317.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-470.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-316.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-302.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-464.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-458.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-114.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-100.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-128.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-289.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-12.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-504.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-262.png
+2026-02-03 10:45:30,102 - DentalSegmentation - WARNING - Mask not found for image: benign-276.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-510.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-538.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-211.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-563.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-205.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-239.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-49.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-75.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-61.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-167.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-173.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-198.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-365.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-403.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-417.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-371.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-359.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-8.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-358.png
+2026-02-03 10:45:30,103 - DentalSegmentation - WARNING - Mask not found for image: benign-9.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-416.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-370.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-364.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-402.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-199.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-172.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-166.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-60.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-74.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-48.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-238.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-562.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-204.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-210.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-206.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-560.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-212.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-89.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-548.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-62.png
+2026-02-03 10:45:30,104 - DentalSegmentation - WARNING - Mask not found for image: benign-76.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-170.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-164.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-158.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-372.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-414.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-400.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-366.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-428.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-399.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-398.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-429.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-401.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-367.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-373.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-415.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-159.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-165.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-171.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-77.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-63.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-549.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-88.png
+2026-02-03 10:45:30,105 - DentalSegmentation - WARNING - Mask not found for image: benign-213.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-207.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-561.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-559.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-565.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-203.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-98.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-217.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-67.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-73.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-149.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-175.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-161.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-439.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-411.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-377.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-363.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-405.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-388.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-389.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-362.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-404.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-410.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-376.png
+2026-02-03 10:45:30,106 - DentalSegmentation - WARNING - Mask not found for image: benign-438.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-160.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-174.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-148.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-72.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-66.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-216.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-564.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-99.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-202.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-558.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-228.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-214.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-200.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-566.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-70.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-64.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-58.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-162.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-176.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-189.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-348.png
+2026-02-03 10:45:30,107 - DentalSegmentation - WARNING - Mask not found for image: benign-406.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-360.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-374.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-412.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-375.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-413.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-407.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-361.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-349.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-188.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-177.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-163.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-59.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-65.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-71.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-201.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-215.png
+2026-02-03 10:45:30,108 - DentalSegmentation - WARNING - Mask not found for image: benign-229.png
+2026-02-03 10:45:30,109 - DentalSegmentation - WARNING - Mask not found for image: normal-9.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-12.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-549.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-213.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-207.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-561.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-398.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-429.png
+2026-02-03 10:45:30,110 - DentalSegmentation - WARNING - Mask not found for image: normal-401.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-367.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-373.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-415.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-159.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-165.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-171.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-170.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-164.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-158.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-372.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-414.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-400.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-366.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-428.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-399.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-206.png
+2026-02-03 10:45:30,111 - DentalSegmentation - WARNING - Mask not found for image: normal-560.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-212.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-548.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-13.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-8.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-11.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-39.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-238.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-562.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-204.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-210.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-358.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-416.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-370.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-364.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-402.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-199.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-172.png
+2026-02-03 10:45:30,112 - DentalSegmentation - WARNING - Mask not found for image: normal-166.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-167.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-173.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-198.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-403.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-417.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-371.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-359.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-211.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-563.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-205.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-239.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-38.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-10.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-28.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-14.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-201.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-215.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-229.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-375.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-413.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-407.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-361.png
+2026-02-03 10:45:30,113 - DentalSegmentation - WARNING - Mask not found for image: normal-349.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-188.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-177.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-163.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-162.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-176.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-189.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-348.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-406.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-360.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-374.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-412.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-228.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-214.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-200.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-566.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-15.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-29.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-17.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-216.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-564.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-202.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-558.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-389.png
+2026-02-03 10:45:30,114 - DentalSegmentation - WARNING - Mask not found for image: normal-362.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-404.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-410.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-376.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-438.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-160.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-174.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-148.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-149.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-175.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-161.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-439.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-411.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-377.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-363.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-405.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-388.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-559.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-565.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-203.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-217.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-16.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-71.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-65.png
+2026-02-03 10:45:30,115 - DentalSegmentation - WARNING - Mask not found for image: normal-59.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-258.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-270.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-516.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-502.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-264.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-489.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-338.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-304.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-462.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-476.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-310.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-106.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-112.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-113.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-107.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-477.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-311.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-305.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-463.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-339.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal-488.png
+2026-02-03 10:45:30,116 - DentalSegmentation - WARNING - Mask not found for image: normal--365.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-503.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-265.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-271.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-517.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-259.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-58.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-64.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-70.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-66.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-298.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-72.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-529.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-99.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-267.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-501.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-515.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-273.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-449.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-313.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-475.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-461.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-307.png
+2026-02-03 10:45:30,117 - DentalSegmentation - WARNING - Mask not found for image: normal-139.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-111.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-105.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-104.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-110.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-138.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-460.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-306.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-312.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-474.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-448.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-514.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-272.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-266.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-98.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-500.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-528.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-73.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-299.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-67.png
+2026-02-03 10:45:30,118 - DentalSegmentation - WARNING - Mask not found for image: normal-63.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-289.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-77.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-504.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-262.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-276.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-88.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-510.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-538.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-470.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-316.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-302.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-464.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-458.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-114.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-100.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-128.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-129.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-101.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-115.png
+2026-02-03 10:45:30,119 - DentalSegmentation - WARNING - Mask not found for image: normal-459.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-303.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-465.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-471.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-317.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-539.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-89.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-277.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-511.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-505.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-263.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-76.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-288.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-62.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-48.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-74.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-60.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-513.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-275.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-261.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-507.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-249.png
+2026-02-03 10:45:30,120 - DentalSegmentation - WARNING - Mask not found for image: normal-498.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-467.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-301.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-315.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-473.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-329.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-103.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-117.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-116.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-102.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-328.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-314.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-472.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-466.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-300.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-499.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-248.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-260.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-506.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-512.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-274.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-61.png
+2026-02-03 10:45:30,121 - DentalSegmentation - WARNING - Mask not found for image: normal-75.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-49.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-50.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-44.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-292.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-78.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-286.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-93.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-87.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-279.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-251.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-537.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-523.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-245.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-480.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-494.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-319.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-325.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-443.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-457.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-331.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-127.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-133.png
+2026-02-03 10:45:30,122 - DentalSegmentation - WARNING - Mask not found for image: normal-132.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-126.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-456.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-330.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-324.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-442.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-318.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-495.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-481.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-522.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-244.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-250.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-536.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-278.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-86.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-92.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-287.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-79.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-293.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-45.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-51.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-47.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-53.png
+2026-02-03 10:45:30,123 - DentalSegmentation - WARNING - Mask not found for image: normal-285.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-291.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-84.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-508.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-90.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-246.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-520.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-534.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-252.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-497.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-483.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-468.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-332.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-454.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-440.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-326.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-118.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-130.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-124.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-125.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-131.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-119.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-441.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-327.png
+2026-02-03 10:45:30,124 - DentalSegmentation - WARNING - Mask not found for image: normal-333.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-455.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-469.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-482.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-496.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-535.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-253.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-247.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-521.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-509.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-91.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-85.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-290.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-284.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-52.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-46.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-280.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-294.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-42.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-56.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-525.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-243.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-257.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-531.png
+2026-02-03 10:45:30,125 - DentalSegmentation - WARNING - Mask not found for image: normal-519.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-81.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-95.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-492.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-486.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-451.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-337.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-323.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-445.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-479.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-135.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-121.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-109.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-108.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-120.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-134.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-478.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-322.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-444.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-450.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-336.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-487.png
+2026-02-03 10:45:30,126 - DentalSegmentation - WARNING - Mask not found for image: normal-493.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-94.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-518.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-80.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-256.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-530.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-524.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-242.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-57.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-43.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-295.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-281.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-297.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-69.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-283.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-55.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-41.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-532.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-254.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-240.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-526.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-268.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-96.png
+2026-02-03 10:45:30,127 - DentalSegmentation - WARNING - Mask not found for image: normal-82.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-485.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-491.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-446.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-320.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-334.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-452.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-308.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-122.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-136.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-137.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-123.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-309.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-335.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-453.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-447.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-321.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-490.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-484.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-83.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-97.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-269.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-241.png
+2026-02-03 10:45:30,128 - DentalSegmentation - WARNING - Mask not found for image: normal-527.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-533.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-255.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-40.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-54.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-282.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-68.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-296.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-33.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-27.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-554.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-232.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-226.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-540.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-385.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-391.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-408.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-420.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-346.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-352.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-434.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-187.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-193.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-178.png
+2026-02-03 10:45:30,129 - DentalSegmentation - WARNING - Mask not found for image: normal-144.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-150.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-151.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-145.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-179.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-192.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-186.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-353.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-435.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-421.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-347.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-409.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-390.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-384.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-227.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-541.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-555.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-233.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-26.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-32.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-1.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-3.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-24.png
+2026-02-03 10:45:30,130 - DentalSegmentation - WARNING - Mask not found for image: normal-30.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-18.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-219.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-543.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-225.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-231.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-557.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-392.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-386.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-379.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-437.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-351.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-345.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-423.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-190.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-184.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-153.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-147.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-146.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-152.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-185.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-191.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-344.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-422.png
+2026-02-03 10:45:30,131 - DentalSegmentation - WARNING - Mask not found for image: normal-436.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-350.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-378.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-387.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-393.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-230.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-556.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-542.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-224.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-218.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-19.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-31.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-25.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-2.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-6.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-21.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-35.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-220.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-546.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-552.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-234.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-208.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-397.png
+2026-02-03 10:45:30,132 - DentalSegmentation - WARNING - Mask not found for image: normal-383.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-354.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-432.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-426.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-340.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-368.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-195.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-181.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-156.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-142.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-143.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-157.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-180.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-194.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-369.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-427.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-341.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-355.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-433.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-382.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-396.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-209.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-553.png
+2026-02-03 10:45:30,133 - DentalSegmentation - WARNING - Mask not found for image: normal-235.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-221.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-547.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-34.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-20.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-7.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-5.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-36.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-22.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-237.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-551.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-545.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-223.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-380.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-394.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-343.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-425.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-431.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-357.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-419.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-182.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-196.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-141.png
+2026-02-03 10:45:30,134 - DentalSegmentation - WARNING - Mask not found for image: normal-155.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-169.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-168.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-154.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-140.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-197.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-183.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-418.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-430.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-356.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-342.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-424.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-395.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-381.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-544.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-222.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-236.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-550.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-23.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-37.png
+2026-02-03 10:45:30,135 - DentalSegmentation - WARNING - Mask not found for image: normal-4.png
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO - Total caries samples: 0
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO - Total normal samples: 0
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO - Data split complete:
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO -   Training samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO -   Validation samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:45:30,135 - DentalSegmentation - INFO -   Test samples: 0 (caries: 0, normal: 0)
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Dataset preparation complete
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - LOADING PRE-TRAINED MODELS
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:45:30,136 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:45:30,136 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - Models loaded successfully
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - RUNNING INFERENCE ON TEST SET
+2026-02-03 10:45:30,136 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,579 - DentalSegmentation - INFO - Initializing Dental Segmentation Pipeline
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - DENTAL SEGMENTATION PIPELINE - SYSTEM INFORMATION
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - PyTorch Version: 2.10.0
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - CUDA Available: False
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - Pipeline initialization complete
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - STARTING PIPELINE IN INFERENCE MODE
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - PREPARING DATASET
+2026-02-03 10:47:49,580 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,593 - DentalSegmentation - WARNING - Mask not found for image: normal-201.png
+2026-02-03 10:47:49,594 - DentalSegmentation - WARNING - Mask not found for image: normal--365.png
+2026-02-03 10:47:49,599 - DentalSegmentation - INFO - Total caries samples: 566
+2026-02-03 10:47:49,599 - DentalSegmentation - INFO - Total normal samples: 564
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Data split complete:
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO -   Training samples: 790 (caries: 396, normal: 394)
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO -   Validation samples: 168 (caries: 84, normal: 84)
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO -   Test samples: 172 (caries: 86, normal: 86)
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Dataset preparation complete
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - LOADING PRE-TRAINED MODELS
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:47:49,600 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:47:49,600 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - Models loaded successfully
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - RUNNING INFERENCE ON TEST SET
+2026-02-03 10:47:49,600 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:47:49,636 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:49,636 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:50,826 - DentalSegmentation - INFO - Saved case study to results/case_studies/case_study_1_normal-336.png
+2026-02-03 10:47:50,832 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:50,832 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:51,618 - DentalSegmentation - INFO - Saved case study to results/case_studies/case_study_2_benign-552.png
+2026-02-03 10:47:51,625 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:51,625 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:52,395 - DentalSegmentation - INFO - Saved case study to results/case_studies/case_study_3_normal-200.png
+2026-02-03 10:47:52,400 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:52,400 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:53,178 - DentalSegmentation - INFO - Saved case study to results/case_studies/case_study_4_benign-72.png
+2026-02-03 10:47:53,185 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:53,185 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,010 - DentalSegmentation - INFO - Saved case study to results/case_studies/case_study_5_benign-156.png
+2026-02-03 10:47:54,018 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,018 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,290 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,290 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,581 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,581 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,869 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:54,869 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,176 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,176 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,490 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,504 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,837 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:55,837 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,143 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,143 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,446 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,446 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,757 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:56,757 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,068 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,068 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,385 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,385 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,705 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:57,705 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,116 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,117 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,405 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,405 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,693 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,693 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,969 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:58,969 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,296 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,296 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,587 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,587 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,875 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:47:59,875 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,216 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,218 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,506 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,506 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,793 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:00,793 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,087 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,087 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,362 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,362 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,692 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,692 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,979 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:01,979 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,268 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,268 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,556 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,557 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,838 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:02,838 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,137 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,137 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,424 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,425 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,707 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:03,707 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,000 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,000 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,305 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,305 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,590 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,590 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,874 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:04,874 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,159 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,159 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,451 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,451 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,745 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:05,745 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,037 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,037 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,334 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,334 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,928 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:06,928 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,213 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,213 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,502 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,502 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,776 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:07,776 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,056 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,056 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,335 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,335 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,622 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,622 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,894 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:08,895 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,181 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,181 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,461 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,461 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,754 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:09,754 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,034 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,034 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,330 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,331 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,939 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:10,939 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,223 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,223 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,501 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,501 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,801 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:11,801 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,087 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,087 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,365 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,365 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,642 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,949 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:12,949 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,239 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,240 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,529 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,529 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,812 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:13,812 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,182 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,182 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,478 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,478 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,769 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:14,770 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,054 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,054 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,342 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,342 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,633 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,633 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,928 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:15,928 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,254 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,254 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,543 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,543 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,838 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:16,838 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,138 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,138 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,429 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,429 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,710 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,710 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,998 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:17,998 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,285 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,285 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,580 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,580 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,876 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:18,876 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,172 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,172 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,464 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,464 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,746 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:19,746 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,032 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,032 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,318 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,318 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,650 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,650 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,941 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:20,941 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,224 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,224 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,521 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,521 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,812 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:21,813 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,100 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,100 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,384 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,384 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,677 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,677 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,955 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:22,955 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,233 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,233 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,556 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,557 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,882 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:23,882 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,168 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,168 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,489 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,490 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,797 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:24,797 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,088 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,088 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,370 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,370 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,661 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,661 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,968 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:25,968 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,264 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,264 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,551 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,552 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,841 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:26,841 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,138 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,138 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,428 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,428 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,713 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:27,713 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,007 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,007 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,305 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,305 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,597 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,597 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,884 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:28,884 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,173 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,173 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,464 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,465 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,761 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:29,761 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,044 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,044 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,330 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,330 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,728 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:30,728 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,025 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,026 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,319 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,319 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,622 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,622 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,920 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:31,920 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,206 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,206 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,521 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,521 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,808 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:32,808 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,104 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,104 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,384 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,384 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,668 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,668 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,967 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:33,967 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,255 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,255 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,562 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,563 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,847 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:34,847 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,134 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,134 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,433 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,433 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,723 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:35,723 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,019 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,019 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,309 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,309 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,600 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,600 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,902 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:36,903 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,198 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,198 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,489 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,489 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,771 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:37,771 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,052 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,052 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,351 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,351 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,631 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,631 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,919 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:38,919 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,207 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,207 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,522 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,522 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,829 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:39,829 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,122 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,122 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,421 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,421 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,700 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:40,700 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,000 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,000 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,289 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,289 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,589 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,589 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,880 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:41,880 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,173 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,173 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,474 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,474 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,766 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:42,766 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:43,053 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:43,053 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 10:48:43,363 - DentalSegmentation - INFO - Inference complete. Processed 172 samples.
+2026-02-03 10:48:43,363 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:43,363 - DentalSegmentation - INFO - GENERATING EVALUATION REPORT
+2026-02-03 10:48:43,363 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - SEGMENTATION EVALUATION SUMMARY
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - Total samples evaluated: 172
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - --------------------------------------------------------------------------------
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - DICE                : Mean=0.0103 ± 0.0209, Median=0.0000, Range=[0.0000, 0.1147]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - IOU                 : Mean=0.0053 ± 0.0109, Median=0.0000, Range=[0.0000, 0.0609]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - PRECISION           : Mean=0.0053 ± 0.0109, Median=0.0000, Range=[0.0000, 0.0609]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - RECALL              : Mean=0.2532 ± 0.3882, Median=0.0000, Range=[0.0000, 1.0000]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - F1_SCORE            : Mean=0.0103 ± 0.0209, Median=0.0000, Range=[0.0000, 0.1147]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - PIXEL_ACCURACY      : Mean=0.6403 ± 0.0050, Median=0.6400, Range=[0.6154, 0.6619]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - SENSITIVITY         : Mean=0.2532 ± 0.3882, Median=0.0000, Range=[0.0000, 1.0000]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - SPECIFICITY         : Mean=0.6407 ± 0.0028, Median=0.6400, Range=[0.6316, 0.6543]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - HAUSDORFF_DISTANCE  : Mean=inf ± nan, Median=inf, Range=[206.3710, inf]
+2026-02-03 10:48:43,965 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:43,969 - DentalSegmentation - INFO - Saved 172 results to results/evaluation_metrics.csv
+2026-02-03 10:48:44,493 - DentalSegmentation - INFO - Saved metrics distribution to results/metrics_distribution.png
+2026-02-03 10:48:44,493 - DentalSegmentation - INFO - Evaluation report complete
+2026-02-03 10:48:44,494 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:48:44,494 - DentalSegmentation - INFO - PIPELINE EXECUTION COMPLETE
+2026-02-03 10:48:44,494 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:56:57,832 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:56:57,833 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 10:56:57,854 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 10:56:57,854 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 10:57:53,417 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,417 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:57:53,448 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:57:53,449 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 10:58:14,583 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:58:14,584 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:58:14,604 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:58:14,604 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:58:14,604 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+2026-02-03 11:01:28,588 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 11:01:28,589 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 11:01:28,613 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 11:01:28,613 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:28,613 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 11:01:58,048 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 11:01:58,067 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 11:01:58,067 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 11:01:58,067 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 11:01:58,068 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:01:58,068 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 11:01:58,068 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:01:58,068 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 11:03:28,162 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 11:03:28,184 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 11:03:28,184 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:28,184 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+2026-02-03 11:03:28,184 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 11:03:28,270 - DentalSegmentation - INFO - Detected 1 bounding boxes
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - Detection scores: [0.646751]
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - Labels: ['dental structure']
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - STAGE 2: SEGMENTATION (SAM-3)
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - Running SAM-3 with 1 box prompts...
+2026-02-03 11:03:28,271 - DentalSegmentation - WARNING - Model not loaded. Call load_model() first.
+2026-02-03 11:03:28,271 - DentalSegmentation - INFO - Generated segmentation mask: (683, 1024)
+2026-02-03 11:03:28,272 - DentalSegmentation - INFO - Predicted pixels: 253176 / 699392
+2026-02-03 11:03:28,272 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:03:28,272 - DentalSegmentation - INFO - SAVING RESULTS
+2026-02-03 11:03:28,272 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:28,275 - DentalSegmentation - INFO - ✓ Saved predicted mask: single_image_results/predicted_mask.png
+2026-02-03 11:03:28,311 - DentalSegmentation - INFO - ✓ Saved overlay visualization: single_image_results/overlay.png
+2026-02-03 11:03:28,341 - DentalSegmentation - INFO - ✓ Saved detection visualization: single_image_results/detections.png
+2026-02-03 11:03:28,341 - DentalSegmentation - INFO - 
+Creating comprehensive visualization...
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - ✓ Saved comprehensive visualization: single_image_results/comprehensive_result.png
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - SUMMARY
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - Input image size: 1024x683
+2026-02-03 11:03:30,292 - DentalSegmentation - INFO - Detections: 1
+2026-02-03 11:03:30,293 - DentalSegmentation - INFO - Segmented pixels: 253176 (36.20%)
+2026-02-03 11:03:30,293 - DentalSegmentation - INFO - 
+All results saved to: single_image_results/
+2026-02-03 11:03:30,293 - DentalSegmentation - INFO - ================================================================================

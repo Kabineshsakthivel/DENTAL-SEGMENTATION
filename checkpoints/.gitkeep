@@ -1,0 +1,2 @@
+# Checkpoints directory for model checkpoints during training
+# Used only if weak supervision is enabled

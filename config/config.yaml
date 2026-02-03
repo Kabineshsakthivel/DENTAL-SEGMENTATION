@@ -1,0 +1,132 @@
+# Configuration for Dental Segmentation Pipeline
+# This file contains all hyperparameters and paths for the system
+
+# Dataset Configuration
+dataset:
+  root_dir: "/Users/kabinesh/Desktop/dental segmentation"  # Updated to absolute path
+  caries_dir: "Carries"        # Subfolder for caries images
+  normal_dir: "Normal"         # Subfolder for normal images
+  images_subdir: "images"      # Subdirectory containing images
+  masks_subdir: "masks"        # Subdirectory containing masks
+  image_extensions: [".jpg", ".png", ".jpeg", ".bmp"]  # Supported formats
+  
+  # Data split ratios (must sum to 1.0)
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  
+  # Random seed for reproducible splits
+  random_seed: 42
+
+# Grounding DINO Configuration
+grounding_dino:
+  # Model checkpoint path (download from official repository)
+  checkpoint_path: "models/groundingdino_swint_ogc.pth"
+  config_path: "models/GroundingDINO_SwinT_OGC.py"
+  
+  # Detection parameters
+  box_threshold: 0.35      # Confidence threshold for bounding box detection
+  text_threshold: 0.25     # Text prompt matching threshold
+  
+  # Text prompts for detection
+  text_prompts:
+    - "tooth"
+    - "dental caries"
+    - "cavity"
+    - "dental structure"
+  
+  # Device configuration
+  device: "cuda"  # Options: "cuda", "cpu"
+
+# SAM-3 Configuration
+sam:
+  # Model checkpoint path (download from official SAM repository)
+  checkpoint_path: "models/sam_vit_h_4b8939.pth"
+  model_type: "vit_h"  # Options: "vit_h", "vit_l", "vit_b"
+  
+  # Segmentation parameters
+  points_per_side: 32
+  pred_iou_thresh: 0.88
+  stability_score_thresh: 0.95
+  crop_n_layers: 0
+  crop_n_points_downscale_factor: 1
+  min_mask_region_area: 100  # Minimum area for valid mask regions
+  
+  # Device configuration
+  device: "cuda"  # Options: "cuda", "cpu"
+
+# Training Configuration (for optional weak supervision of Grounding DINO)
+training:
+  enable_weak_supervision: false  # Set to true to adapt Grounding DINO
+  epochs: 50
+  batch_size: 8
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  optimizer: "AdamW"
+  
+  # Checkpoint saving
+  save_interval: 10  # Save every N epochs
+  checkpoint_dir: "checkpoints"
+
+# Evaluation Configuration
+evaluation:
+  # Metrics to compute
+  metrics:
+    - "dice"
+    - "iou"
+    - "precision"
+    - "recall"
+    - "f1_score"
+    - "pixel_accuracy"
+    - "sensitivity"
+    - "specificity"
+    - "hausdorff_distance"
+  
+  # Save evaluation results
+  save_predictions: true
+  save_overlays: true
+  save_error_maps: true
+  save_metrics_csv: true
+  
+  # Output directories
+  output_dir: "results"
+  predictions_dir: "results/predictions"
+  overlays_dir: "results/overlays"
+  error_maps_dir: "results/error_maps"
+  case_studies_dir: "results/case_studies"
+
+# Visualization Configuration
+visualization:
+  # Color schemes for overlays (RGB format)
+  colors:
+    prediction: [255, 0, 0]      # Red for predictions
+    ground_truth: [0, 255, 0]    # Green for ground truth
+    true_positive: [0, 255, 0]   # Green
+    false_positive: [255, 0, 0]  # Red
+    false_negative: [0, 0, 255]  # Blue
+    true_negative: [255, 255, 255]  # White
+  
+  # Overlay transparency
+  alpha: 0.4  # 0.0 = transparent, 1.0 = opaque
+  
+  # Figure settings
+  dpi: 300
+  figure_format: "png"  # Options: "png", "jpg", "pdf"
+  
+  # Font sizes for plots
+  title_fontsize: 14
+  label_fontsize: 12
+  tick_fontsize: 10
+
+# Logging Configuration
+logging:
+  level: "INFO"  # Options: "DEBUG", "INFO", "WARNING", "ERROR"
+  log_file: "logs/pipeline.log"
+  console_output: true
+
+# System Configuration
+system:
+  num_workers: 4  # Number of workers for data loading
+  use_gpu: true
+  gpu_id: 0
+  mixed_precision: false  # Use mixed precision for faster inference

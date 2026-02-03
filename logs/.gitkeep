@@ -1,0 +1,3 @@
+# Logs directory for pipeline execution logs
+# Generated automatically during runtime
+*.log

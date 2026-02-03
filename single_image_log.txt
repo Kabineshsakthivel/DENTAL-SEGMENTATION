@@ -1,0 +1,40 @@
+2026-02-03 10:57:53,417 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,417 - DentalSegmentation - INFO - SINGLE IMAGE INFERENCE - DENTAL SEGMENTATION
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Input image: test_input.jpg
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Output directory: single_image_results
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - Device: cpu
+2026-02-03 10:57:53,419 - DentalSegmentation - INFO - 
+Loading image...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Image size: 1024x683 pixels
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - 
+Initializing models...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - GroundingDINO detector initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - SAM-3 segmentor initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Visualization module initialized
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading Grounding DINO...
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading Grounding DINO model...
+2026-02-03 10:57:53,448 - DentalSegmentation - WARNING - Checkpoint not found: models/groundingdino_swint_ogc.pth. Please download from official Grounding DINO repository.
+2026-02-03 10:57:53,448 - DentalSegmentation - INFO - Loading SAM-3...
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - Loading SAM-3 model...
+2026-02-03 10:57:53,449 - DentalSegmentation - WARNING - Checkpoint not found: models/sam_vit_h_4b8939.pth. Please download from official SAM repository.
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - 
+================================================================================
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - STAGE 1: OBJECT DETECTION (Grounding DINO)
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - ================================================================================
+2026-02-03 10:57:53,449 - DentalSegmentation - INFO - Text prompts: ['tooth', 'dental caries', 'cavity', 'dental structure']
+Traceback (most recent call last):
+  File "/Users/kabinesh/Desktop/dental segmentation/run_single_image.py", line 203, in <module>
+    run_single_image_inference(args.input, args.output)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kabinesh/Desktop/dental segmentation/run_single_image.py", line 78, in run_single_image_inference
+    boxes, scores, labels = detector.detect(
+                            ~~~~~~~~~~~~~~~^
+        image_rgb,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        text_threshold=config['grounding_dino']['text_threshold']
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: GroundingDINODetector.detect() got an unexpected keyword argument 'text_prompts'. Did you mean 'text_prompt'?

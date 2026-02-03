@@ -1,0 +1,75 @@
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+############################
+# Virtual environments
+############################
+venv/
+env/
+.venv/
+ENV/
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# ML / Deep Learning outputs
+############################
+checkpoints/
+logs/
+results/
+single_image_results/
+runs/
+wandb/
+
+############################
+# Dataset & test artifacts
+############################
+test data/
+test_input.jpg
+single_image_log.txt
+
+############################
+# Model weights
+############################
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+############################
+# IDEs / Editors
+############################
+.vscode/
+.idea/
+*.swp
+
+############################
+# Environment & secrets
+############################
+.env
+.env.local
+
+############################
+# Build / cache
+############################
+build/
+dist/
+*.egg-info/

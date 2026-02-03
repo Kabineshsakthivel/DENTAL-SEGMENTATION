@@ -1,0 +1,41 @@
+# Core dependencies for Dental Segmentation Pipeline
+# Python >= 3.8 required
+
+# Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=9.5.0
+scikit-image>=0.21.0
+
+# Grounding DINO dependencies
+transformers>=4.30.0
+timm>=0.9.0
+supervision>=0.3.0
+
+# SAM dependencies
+segment-anything>=1.0
+
+# Data handling
+pandas>=1.5.0
+scikit-learn>=1.3.0
+albumentations>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Configuration and utilities
+PyYAML>=6.0
+tqdm>=4.65.0
+scipy>=1.10.0
+
+# Metrics computation
+medpy>=0.4.0  # For Hausdorff distance
+
+# Optional but recommended
+tensorboard>=2.13.0  # For training monitoring if weak supervision is enabled
